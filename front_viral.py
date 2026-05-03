@@ -100,3 +100,28 @@ codigo_do_anuncio = """
 
 # A função components.html pega o texto acima e renderiza como uma página web real
 components.html(codigo_do_anuncio, height=100)
+st.markdown("---") 
+
+# 7. ÁREA DE MONETIZAÇÃO (ANÚNCIOS)
+st.subheader("Publicidade")
+
+# Variável que guarda o código em HTML e JavaScript fornecido pelo Google AdSense
+# ATENÇÃO: Substitua os 'ca-pub-XXXXX' e 'data-ad-slot' pelos números da sua conta AdSense!
+codigo_do_adsense = """
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000"
+     crossorigin="anonymous"></script>
+<!-- Bloco de Anúncio Streamlit -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-0000000000000000"
+     data-ad-slot="1234567890"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+"""
+
+# A função components renderiza o código acima. 
+# Aumentamos o 'height' para 250 pixels para garantir que o banner caiba na tela.
+components.html(codigo_do_adsense, height=250)
