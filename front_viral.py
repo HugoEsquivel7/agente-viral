@@ -83,23 +83,6 @@ if st.button("Gerar Conteúdo ✨"):
         # Aviso amarelo se clicar no botão com a caixa vazia
         st.warning("Por favor, digite um tema na caixa de texto antes de gerar!")
         st.markdown("---") # Adiciona uma linha horizontal para separar o conteúdo
-
-# 7. ÁREA DE MONETIZAÇÃO (ANÚNCIOS)
-st.subheader("Publicidade")
-
-# Aqui é onde você vai colar o código fornecido pela plataforma de anúncios no futuro.
-# Por enquanto, criei um bloco HTML visual de exemplo para você ver como fica na tela.
-codigo_do_anuncio = """
-<div style="background-color: #f9f9f9; border: 2px dashed #cccccc; padding: 20px; text-align: center; border-radius: 8px;">
-    <p style="color: #666666; font-family: Arial, sans-serif; margin: 0;">
-        Espaço reservado para o seu anúncio (Google AdSense, etc.)<br>
-        <em>Cole o script HTML/JS aqui!</em>
-    </p>
-</div>
-"""
-
-# A função components.html pega o texto acima e renderiza como uma página web real
-components.html(codigo_do_anuncio, height=100)
 st.markdown("---") 
 
 # 7. ÁREA DE MONETIZAÇÃO (ANÚNCIOS)
@@ -125,3 +108,4 @@ codigo_do_adsense = """
 # A função components renderiza o código acima. 
 # Aumentamos o 'height' para 250 pixels para garantir que o banner caiba na tela.
 components.html(codigo_do_adsense, height=250)
+
